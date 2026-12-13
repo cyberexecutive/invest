@@ -11,3 +11,7 @@ $RECYCLE.BIN/
 
 __pycache__/
 *.pyc
+
+# Proteção do E-book pago (não publicar PDF/HTML completo no GitHub Pages público)
+ebook/
+*.pdf
