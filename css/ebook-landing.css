@@ -584,6 +584,7 @@ img {
 /* ==================== SEÇÕES GENÉRICAS ==================== */
 .section {
   padding: 74px 0;
+  scroll-margin-top: 76px;
 }
 
 .section-alt {

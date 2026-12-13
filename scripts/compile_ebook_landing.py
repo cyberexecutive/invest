@@ -64,7 +64,7 @@ def build_landing_html():
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/ebook-landing.css?v=1.0" />
+  <link rel="stylesheet" href="css/ebook-landing.css?v=1.1" />
 
   <!-- Schema.org JSON-LD (Book + Offer + FAQPage) -->
   <script type="application/ld+json">
@@ -174,7 +174,7 @@ def build_landing_html():
         <li><a href="#faq">Dúvidas</a></li>
       </ul>
 
-      <a href="{CHECKOUT_URL}" target="_blank" rel="noopener" class="btn btn-pix btn-sm js-checkout-link">
+      <a href="#oferta" class="btn btn-pix btn-sm">
         Baixar — R$ 37,60 no Pix
       </a>
     </div>
@@ -213,7 +213,7 @@ def build_landing_html():
           </div>
 
           <div class="hero-ctas">
-            <a href="{CHECKOUT_URL}" target="_blank" rel="noopener" class="btn btn-pix btn-lg js-checkout-link">
+            <a href="#oferta" class="btn btn-pix btn-lg">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
               QUERO DOMINAR MEU DINHEIRO (20% OFF PIX)
             </a>
@@ -319,7 +319,7 @@ def build_landing_html():
         <p class="roi-text">
           <strong>O argumento definitivo de retorno:</strong> este e-book custa <span class="em">R$ 37,60 no Pix</span> (menos que um pedido de delivery). Só ao cancelar <strong>uma única tarifa bancária de R$ 45/mês</strong> usando a Resolução nº 3.919 do Banco Central (Lição 05), o livro se paga na primeira hora de leitura e devolve <strong>R$ 540 por ano</strong> para o seu bolso.
         </p>
-        <a href="{CHECKOUT_URL}" target="_blank" rel="noopener" class="btn btn-gold btn-lg js-checkout-link" style="white-space: nowrap;">
+        <a href="#oferta" class="btn btn-gold btn-lg" style="white-space: nowrap;">
           Garantir por R$ 37,60 →
         </a>
       </div>
@@ -680,8 +680,8 @@ def build_landing_html():
       </div>
 
       <div style="text-align: center; margin-top: 38px;">
-        <a href="{CHECKOUT_URL}" target="_blank" rel="noopener" class="btn btn-gold btn-lg js-checkout-link">
-          Quero Garantir Meu E-book Agora — R$ 37,60 no Pix →
+        <a href="#oferta" class="btn btn-gold btn-lg">
+          Ver Oferta Especial no Pix — R$ 37,60 ↑
         </a>
       </div>
     </div>
@@ -714,8 +714,8 @@ def build_landing_html():
       <small>20% OFF no Pix</small>
       <strong>R$ 37,60</strong>
     </div>
-    <a href="{CHECKOUT_URL}" target="_blank" rel="noopener" class="btn btn-pix btn-sm js-checkout-link" style="flex:1;">
-      Baixar E-book Agora →
+    <a href="#oferta" class="btn btn-pix btn-sm" style="flex:1;">
+      Ver Oferta Pix →
     </a>
   </div>
 
